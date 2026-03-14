@@ -15,26 +15,26 @@ from selenium.common.exceptions import TimeoutException
 
 # ---------------- URLS ----------------
 BASE_URL = [
-  "https://www.shiksha.com/university/royal-global-university-guwahati-52094",
-  "https://www.shiksha.com/college/smbt-group-of-institutions-nashik-67975",
-  "https://www.shiksha.com/college/atal-bihari-vajpayee-government-medical-college-vidisha-65265",
-  "https://www.shiksha.com/college/iimt-group-of-colleges-greater-noida-3248",
-  "https://www.shiksha.com/university/avinashilingam-institute-for-home-science-and-higher-education-for-women-coimbatore-64335",
-  "https://www.shiksha.com/college/indira-gandhi-medical-college-and-hospital-shimla-62631",
-  "https://www.shiksha.com/college/dev-bhoomi-medical-college-of-ayurveda-and-hospital-dehradun-87479",
-  "https://www.shiksha.com/university/charotar-university-of-science-and-technology-charusat-anand-53857",
-  "https://www.shiksha.com/college/dev-bhoomi-uttarakhand-university-dehradun-47413",
-  "https://www.shiksha.com/university/sndt-college-mumbai-58093",
-  "https://www.shiksha.com/university/dibrugarh-university-31514",
-  "https://www.shiksha.com/college/dr-s-n-medical-college-jodhpur-62739",
-  "https://www.shiksha.com/college/h-b-t-medical-college-and-dr-r-n-cooper-municipal-general-hospital-juhu-mumbai-62729",
-  "https://www.shiksha.com/college/shri-sai-college-of-nursing-and-paramedical-science-patna-145929",
-  "https://www.shiksha.com/university/jawaharlal-nehru-university-delhi-4225",
-  "https://www.shiksha.com/university/sher-e-kashmir-university-of-agricultural-sciences-and-technology-of-jammu-23568",
-  "https://www.shiksha.com/college/psg-college-of-arts-and-science-psgcas-coimbatore-1855",
-  "https://www.shiksha.com/college/ntr-college-of-veterinary-science-krishna-101879",
-  "https://www.shiksha.com/college/krupanidhi-college-of-pharmacy-krupanidhi-group-of-institutions-sarjapur-road-bangalore-53949",
-  "https://www.shiksha.com/college/school-of-allied-health-sciences-vinayaka-mission-s-kirupananda-variyar-medical-college-and-hospitals-campus-salem-238566",
+  "https://www.shiksha.com/college/izee-group-of-institutions-powered-by-sunstone-hennur-main-road-bangalore-213061",
+  "https://www.shiksha.com/college/annamacharya-institute-of-technology-and-sciences-utukur-kadapa-46587",
+  "https://www.shiksha.com/college/aurora-s-scientific-technological-research-academy-telangana-other-47324",
+  "https://www.shiksha.com/college/manish-institute-of-management-gujarat-other-48053",
+  "https://www.shiksha.com/college/bharat-aviation-academy-sun-educational-trust-trivandrum-53482",
+  "https://www.shiksha.com/college/chennais-amirta-international-institute-of-hotel-management-hyderabad-campus-56965",
+  "https://www.shiksha.com/college/lingarajappa-engineering-college-bidar-59169",
+  "https://www.shiksha.com/college/gyan-bharti-institute-of-technology-meerut-59891",
+  "https://www.shiksha.com/college/jayamukhi-institute-of-management-science-warangal-62107",
+  "https://www.shiksha.com/college/sree-kavitha-institute-of-management-khammam-62255",
+  "https://www.shiksha.com/college/krr-institute-of-information-technology-telangana-other-62349",
+  "https://www.shiksha.com/college/dr-agarala-eswara-reddi-mba-college-chittoor-62439",
+  "https://www.shiksha.com/college/aryabhatta-college-of-management-ajmer-62583",
+  "https://www.shiksha.com/college/sunrise-group-of-institutions-udaipur-66817",
+  "https://www.shiksha.com/college/adept-institute-of-management-studies-and-research-dharwad-67305",
+  "https://www.shiksha.com/college/lakshmi-narain-college-of-technology-and-science-indore-67677",
+  "https://www.shiksha.com/college/bhagwati-institute-of-professional-studies-ghaziabad-149109",
+  "https://www.shiksha.com/college/neotech-institute-of-management-studies-bhopal-157059",
+  "https://www.shiksha.com/college/shree-saraswati-gyanpeeth-shiksha-mahavidyalaya-indore-157063",
+  "https://www.shiksha.com/college/sanjivani-international-dewas-157095",
 ]
 
 
@@ -9241,7 +9241,7 @@ def parse_faq_scholarships_section(driver, URLS):
 def scrape_mba_colleges():
     driver = create_driver()
     all_data = []
-    c_count =181
+    c_count =2711
 
     try:
         for base_url in BASE_URL:
